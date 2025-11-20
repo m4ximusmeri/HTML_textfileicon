@@ -1,0 +1,87 @@
+
+/* Google Fonts istifadə edəcəyin zaman buraya font-family əlavə edəcəksən */
+/* misal: font-family: 'Playfair Display', serif; */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f5f6fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    width: 420px;
+    background: #ffffff;
+    padding: 70px 50px;
+    text-align: center;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Böyük script font (Wedding, the) */
+.script-big {
+    font-family: FONT_1;   /* Buraya öz script fontunu yaz */
+    font-size: 62px;
+    margin: 0;
+    line-height: 1;
+}
+
+.the {
+    margin-bottom: 15px;
+}
+
+.wedding {
+    margin-bottom: 10px;
+}
+
+/* "of" yazısı */
+.script-small {
+    font-family: FONT_1;  
+    font-size: 38px;
+    margin-top: 5px;
+    margin-bottom: 35px;
+}
+
+/* Adlar */
+.names {
+    font-family: FONT_2;   /* Sans-serif və ya serif font üçün */
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-top: 20px;
+    margin-bottom: 35px;
+}
+
+/* Kiçik mətn */
+.small-text {
+    font-family: FONT_2;
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    margin-bottom: 20px;
+}
+
+/* Tarix */
+.date {
+    font-family: FONT_2;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+}
+
+/* Məkan */
+.place {
+    font-family: FONT_2;
+    font-size: 12px;
+    letter-spacing: 1.8px;
+    margin-bottom: 35px;
+}
+
+/* Footer */
+.footer {
+    font-family: FONT_1;
+    font-size: 13px;
+    font-style: italic;
+}
